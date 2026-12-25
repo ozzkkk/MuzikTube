@@ -1,0 +1,14 @@
+{
+  "name": "MüzikTube",
+  "short_name": "MüzikTube",
+  "description": "Reklamsız video keşfetme ve izleme arayüzü",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101114",
+  "theme_color": "#101114",
+  "lang": "tr",
+  "icons": [
+    {"src":"./assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
