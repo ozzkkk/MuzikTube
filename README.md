@@ -10,3 +10,7 @@ GitHub Actions, `main` dalına gelen her değişiklikte GitHub Pages'e dağıtı
 - Sunucular geçici olarak kapanabilir veya YouTube tarafındaki değişikliklerden etkilenebilir. Uygulama içindeki Ayarlar bölümünden başka sunucu seçilebilir.
 - Bu proje YouTube içeriğini barındırmaz veya indirmez.
 - Piped projesi AGPL-3.0 lisanslıdır; bu depo bağımsız bir arayüzdür ve Piped'in resmî ürünü değildir.
+
+## Uygulama
+
+Yayın adresi: https://ozzkkk.github.io/MuzikTube/
