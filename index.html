@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101114">
+  <meta name="description" content="MüzikTube — reklamsız video keşfetme ve izleme deneyimi.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./assets/icon.svg">
+  <link rel="stylesheet" href="./style.css">
+  <title>MüzikTube</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="MüzikTube ana sayfa"><span class="brand-icon">▶</span><span>Müzik<span class="accent">Tube</span></span></a>
+    <div class="top-actions"><button id="installBtn" class="subtle hidden">Uygulamayı yükle</button><button id="settingsBtn" class="icon-btn" aria-label="Ayarlar">⚙</button></div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow">DAHA SADE · DAHA ÖZGÜR</div>
+      <h1>Ne izlemek <span class="accent">istersiniz?</span></h1>
+      <p>YouTube videolarını Piped altyapısıyla reklamsız keşfedin.</p>
+      <form id="searchForm" class="searchbar">
+        <input id="searchInput" type="search" placeholder="Video, müzik veya kanal ara..." autocomplete="off" aria-label="Arama">
+        <button type="submit" aria-label="Ara">Ara <span>⌕</span></button>
+      </form>
+      <div class="quick-links"><button data-query="Türkçe müzik">Türkçe müzik</button><button data-query="lofi music">Lofi</button><button data-query="belgesel">Belgesel</button><button data-query="canlı performans">Canlı performans</button></div>
+    </section>
+    <section class="results-section">
+      <div class="section-head"><div><div class="eyebrow">KEŞFET</div><h2 id="sectionTitle">Popüler videolar</h2></div><span id="resultCount" class="muted"></span></div>
+      <div id="status" class="status">Videolar yükleniyor…</div>
+      <div id="results" class="video-grid"></div>
+    </section>
+    <section id="playerSection" class="player-section hidden">
+      <div class="section-head"><div><div class="eyebrow">ŞİMDİ OYNATILIYOR</div><h2 id="playerTitle">Video</h2></div><button id="closePlayer" class="subtle">Kapat ✕</button></div>
+      <div class="player-wrap"><iframe id="player" title="Video oynatıcı" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="no-referrer"></iframe></div>
+      <p class="muted player-note">Oynatma Piped sunucusu üzerinden sağlanır. Sunucu geçici olarak çalışmıyorsa Ayarlar bölümünden başka bir sunucu seçebilirsiniz.</p>
+    </section>
+  </main>
+  <footer><span>© <span id="year"></span> MüzikTube</span><span>Bağımsız arayüz · Piped altyapısı</span></footer>
+  <dialog id="settingsDialog">
+    <form method="dialog" class="dialog-head"><div><div class="eyebrow">BAĞLANTI</div><h2>Ayarlar</h2></div><button class="icon-btn" aria-label="Kapat">✕</button></form>
+    <label for="instanceSelect">Piped API sunucusu</label>
+    <select id="instanceSelect">
+      <option value="https://pipedapi.kavin.rocks">Resmî — kavin.rocks</option>
+      <option value="https://pipedapi.leptons.xyz">Leptons</option>
+      <option value="https://piped-api.privacy.com.de">Privacy.com.de</option>
+      <option value="https://pipedapi.adminforge.de">AdminForge</option>
+      <option value="https://api.piped.yt">Piped YT</option>
+    </select>
+    <p class="muted small">Herkese açık sunucuların çalışma durumu değişebilir. Seçiminiz bu cihazda saklanır.</p>
+    <div class="dialog-actions"><button id="testInstance" type="button" class="subtle">Bağlantıyı dene</button><button id="saveSettings" type="button" class="primary">Kaydet</button></div>
+    <p id="settingsStatus" class="small muted" aria-live="polite"></p>
+  </dialog>
+  <script src="./app.js" defer></script>
+</body>
+</html>
